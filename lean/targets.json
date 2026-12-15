@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-090040-B251-ErdosPurdyMaximumAreaTriangleCount",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "6a4f4ed630923c057a4b73077959e5b780a2544723c45343aac9a469bb63628b",
+      "source": {
+        "revision": "fdb192a0a223064ca323e2af87289bd00328b4ea",
+        "path": "README.md",
+        "sha256": "7630c52e01d3ebf2f4d083c9279f096e75f8d550730acd7614307984bed54842",
+        "authors": [
+          "Paul Erdős",
+          "George Purdy"
+        ],
+        "locator": "Section 4, second paragraph on page 251, asking for the number of triangles of maximum positive area.",
+        "prior_credit": "Erdős and Purdy posed the problem and gave weaker bounds. Braß, Rote and Swanepoel proved the sharp linear bound and gave configurations attaining it."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each integer $nge4$, prove that the largest possible number of maximum-area triangles determined by a planar set of $n$ distinct points is exactly $n$.",
+          "title": "Erdős–Purdy problem on the number of maximum-area triangles",
+          "value": "The target fixes the count by requiring both the universal upper bound and a configuration that attains it."
+        },
+        "zh": {
+          "statement": "证明对每个整数 $nge4$，含 $n$ 个不同点的平面点集所确定的最大面积三角形数的极值恰好为 $n$。",
+          "title": "埃尔德什–珀迪的最大面积三角形计数问题",
+          "value": "目标同时验证统一上界和达到该上界的点集。"
+        }
+      }
+    }
+  }
 }
