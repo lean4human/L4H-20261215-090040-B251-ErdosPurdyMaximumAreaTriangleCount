@@ -1,3 +1,19 @@
+# Erdős–Purdy problem on the number of maximum-area triangles
+
+## Original statement
+
+For each integer $nge4$, prove that the largest possible number of maximum-area triangles determined by a planar set of $n$ distinct points is exactly $n$.
+
+## Source or original work
+
+Paul Erdős and George Purdy, Some Extremal Problems in Geometry (1971), Section 4, page 251.
+
+## Definitions and assumptions
+
+Count unordered three-element subsets with positive area equal to the largest triangle area in that point set. A collinear set has count zero.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
