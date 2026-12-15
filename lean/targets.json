@@ -15,9 +15,9 @@
       "state": "preparing",
       "target_digest": "6a4f4ed630923c057a4b73077959e5b780a2544723c45343aac9a469bb63628b",
       "source": {
-        "revision": "04751176bc3270af3a06f64def15cc698d8b3c26",
+        "revision": "d98775afca8ed4743b7e18144bb40468920ea9ef",
         "path": "README.md",
-        "sha256": "9a7417ba8563200e7e97152e0bc8670bb17bd7feb16dd261d2b8762d65087459",
+        "sha256": "6af90c066a0421cb126c63e6bce6f6908e08949c581cc1c94b544d8cf1b8520a",
         "authors": [
           "Paul Erdős",
           "George Purdy"
@@ -27,12 +27,12 @@
       },
       "reading": {
         "en": {
-          "statement": "For each integer $nge4$, prove that the largest possible number of maximum-area triangles determined by a planar set of $n$ distinct points is exactly $n$.",
+          "statement": "Determine the largest possible number of maximum positive-area triangles formed by a planar set of $n$ distinct points. The extremal number is zero for $0 \\le n \\le 2$, one for $n=3$, and $n$ for $n \\ge 4$. In each case, the bound holds for every such point set and is attained by some set.",
           "title": "Erdős–Purdy problem on the number of maximum-area triangles",
           "value": "The target fixes the count by requiring both the universal upper bound and a configuration that attains it."
         },
         "zh": {
-          "statement": "证明对每个整数 $nge4$，含 $n$ 个不同点的平面点集所确定的最大面积三角形数的极值恰好为 $n$。",
+          "statement": "求含 $n$ 个不同点的平面点集里，面积达到最大正面积的三角形数的极值。当 $0 \\le n \\le 2$ 时极值为零，当 $n=3$ 时为一，当 $n \\ge 4$ 时为 $n$。每个上界对所有相应点集成立，且存在点集达到该值。",
           "title": "埃尔德什–珀迪的最大面积三角形计数问题",
           "value": "目标同时验证统一上界和达到该上界的点集。"
         }
