@@ -10,7 +10,7 @@ The portal freezes the statement below and registers the exact [Lean target](../
 
 ## Original statement
 
-    For each integer $nge4$, prove that the largest possible number of maximum-area triangles determined by a planar set of $n$ distinct points is exactly $n$.
+    Determine the largest possible number of maximum positive-area triangles formed by a planar set of $n$ distinct points. The extremal number is zero for $0 \le n \le 2$, one for $n=3$, and $n$ for $n \ge 4$. In each case, the bound holds for every such point set and is attained by some set.
 
 ## Source or original work
 
@@ -28,7 +28,7 @@ Location: Section 4, second paragraph on page 251, asking for the number of tria
 
 Erdős and Purdy posed the problem and gave weaker bounds. Braß, Rote and Swanepoel proved the sharp linear bound and gave configurations attaining it.
 
-Previous manuscript commit: `fdb192a0a223064ca323e2af87289bd00328b4ea`
+Previous manuscript commit: `04751176bc3270af3a06f64def15cc698d8b3c26`
 
 ## 中文题名
 
@@ -36,7 +36,7 @@ Previous manuscript commit: `fdb192a0a223064ca323e2af87289bd00328b4ea`
 
 ## 中文题面
 
-证明对每个整数 $nge4$，含 $n$ 个不同点的平面点集所确定的最大面积三角形数的极值恰好为 $n$。
+求含 $n$ 个不同点的平面点集里，面积达到最大正面积的三角形数的极值。当 $0 \le n \le 2$ 时极值为零，当 $n=3$ 时为一，当 $n \ge 4$ 时为 $n$。每个上界对所有相应点集成立，且存在点集达到该值。
 
 ## 中文假设
 
