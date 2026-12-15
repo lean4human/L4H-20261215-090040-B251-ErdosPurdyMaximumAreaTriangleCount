@@ -1,0 +1,94 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Count unordered three-element subsets with positive area equal to the largest triangle area in that point set. A collinear set has count zero.",
+      "id": "count",
+      "lean_fragment": "((P.powersetCard 3).filter (fun T =>\n    ∃ a ∈ T, ∃ b ∈ T, ∃ c ∈ T,\n      0 < erdosPurdyTwiceArea a b c ∧\n        ∀ x ∈ P, ∀ y ∈ P, ∀ z ∈ P,\n          erdosPurdyTwiceArea x y z ≤ erdosPurdyTwiceArea a b c)).card",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The extremal number is zero for $0 \\le n \\le 2$, one for $n=3$, and $n$ for $n \\ge 4$.",
+      "id": "values",
+      "lean_fragment": "∀ n : ℕ,\n    let bound : ℕ := if n < 3 then 0 else if n = 3 then 1 else n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "the bound holds for every such point set",
+      "id": "upper",
+      "lean_fragment": "(∀ P : Finset ErdosPurdyAreaPlane, P.card = n → erdosPurdyMaximumAreaCount P ≤ bound)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "is attained by some set.",
+      "id": "attainment",
+      "lean_fragment": "(∃ P : Finset ErdosPurdyAreaPlane, P.card = n ∧ erdosPurdyMaximumAreaCount P = bound)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-d98775afca8ed4743b7e18144bb40468920ea9ef",
+  "reading": {
+    "en": {
+      "contribution": "The formal statement gives the exact count at every finite cardinality, with a universal bound and an attaining configuration.",
+      "credit": "Paul Erdős and George Purdy posed the question. Peter Braß, Günter Rote and Konrad J. Swanepoel proved the sharp bound.",
+      "motivation": "For a fixed number of planar points, ask how many triangles can tie for the largest positive area.",
+      "statement": "Determine the largest possible number of maximum positive-area triangles formed by a planar set of $n$ distinct points. The extremal number is zero for $0 \\le n \\le 2$, one for $n=3$, and $n$ for $n \\ge 4$. In each case, the bound holds for every such point set and is attained by some set.",
+      "title": "Erdős–Purdy problem on the number of maximum-area triangles"
+    },
+    "zh": {
+      "contribution": "形式陈述给出每个有限点数的准确极值，同时要求普遍上界和达到该值的点集。",
+      "credit": "Paul Erdős 与 George Purdy 提出问题。Peter Braß、Günter Rote 与 Konrad J. Swanepoel 证明了精确上界。",
+      "motivation": "固定平面点集的点数，求同时取得最大正面积的三角形最多有多少个。",
+      "statement": "求含 $n$ 个不同点的平面点集里，面积达到最大正面积的三角形数的极值。当 $0 \\le n \\le 2$ 时极值为零，当 $n=3$ 时为一，当 $n \\ge 4$ 时为 $n$。每个上界对所有相应点集成立，且存在点集达到该值。",
+      "title": "埃尔德什–珀迪的最大面积三角形计数问题"
+    }
+  },
+  "repository": "lean4human/L4H-20261215-090040-B251-ErdosPurdyMaximumAreaTriangleCount",
+  "review_scope": {
+    "boundary_cases": "少于三个点时没有三点子集。三个非共线点恰有一个。全共线集面积均为零。",
+    "correspondence": {
+      "conclusion": "精确极值在点数零至二时为零，三时为一，四及以上时等于点数。",
+      "correspondence": "Lean 把三段共用的界写成一个自然数，并把普遍不等式和达到该界的存在式合取。",
+      "definitions": "无序三点子集每份计一次，面积以坐标行列式的绝对值乘二分之一度量。",
+      "hypotheses": "输入为实欧氏平面内有限点集，含恰好指定数量的不同点。",
+      "reviewer": "site-review-RoJj4v772KKf4IX_f4Huh6TUF4kperYfv8aou0qOPy4",
+      "scope": "1971 年原问及 1975 年重述确定问题归属，2001 年定理 1 和第 2 节支撑大规模情形，三点以下和三点另作初等核对。",
+      "source_statement": "1971 年第 251 页第 4 节第二段问最大和最小非零面积的三角形各能出现多少次。本稿登记最大正面积一支。"
+    },
+    "dependencies": "数学依据为两份原始出处和 2001 年定理 1 及第 2 节。固定 Lean 使用 Mathlib 的二维欧氏空间和定基数幂集。",
+    "domains": "EuclideanSpace ℝ (Fin 2) 给出二维实欧氏空间，Finset 给出有限且无重复的点集。",
+    "nonvacuity": "空集、单点和两点集给出小点数例子，三个非共线点和沿正方形底边增点给出其余例子。",
+    "preparer": "site-publication-d98775afca8ed4743b7e18144bb40468920ea9ef",
+    "reviewer": "site-review-RoJj4v772KKf4IX_f4Huh6TUF4kperYfv8aou0qOPy4",
+    "source_sha256": "6af90c066a0421cb126c63e6bce6f6908e08949c581cc1c94b544d8cf1b8520a",
+    "target_digest": "6a4f4ed630923c057a4b73077959e5b780a2544723c45343aac9a469bb63628b"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Paul Erdős",
+      "George Purdy"
+    ],
+    "locator": "Section 4, second paragraph on page 251, asking for the number of triangles of maximum positive area.",
+    "path": "README.md",
+    "prior_credit": "Erdős and Purdy posed the problem and gave weaker bounds. Braß, Rote and Swanepoel proved the sharp linear bound and gave configurations attaining it.",
+    "revision": "d98775afca8ed4743b7e18144bb40468920ea9ef",
+    "sha256": "6af90c066a0421cb126c63e6bce6f6908e08949c581cc1c94b544d8cf1b8520a"
+  },
+  "source_digest": "6af90c066a0421cb126c63e6bce6f6908e08949c581cc1c94b544d8cf1b8520a",
+  "sources": {
+    "README.md": {
+      "sha256": "6af90c066a0421cb126c63e6bce6f6908e08949c581cc1c94b544d8cf1b8520a"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.InnerProductSpace.PiL2\nimport Mathlib.Data.Finset.Powerset\n\nabbrev ErdosPurdyAreaPlane := EuclideanSpace ℝ (Fin 2)\n\n/-- Twice the unsigned area of the triangle with vertices a, b and c. -/\nnoncomputable def erdosPurdyTwiceArea (a b c : ErdosPurdyAreaPlane) : ℝ :=\n  |(b 0 - a 0) * (c 1 - a 1) - (b 1 - a 1) * (c 0 - a 0)|\n\n/-- Count the three-element subsets of maximum positive area. -/\nnoncomputable def erdosPurdyMaximumAreaCount (P : Finset ErdosPurdyAreaPlane) : ℕ := by\n  classical\n  exact ((P.powersetCard 3).filter (fun T =>\n    ∃ a ∈ T, ∃ b ∈ T, ∃ c ∈ T,\n      0 < erdosPurdyTwiceArea a b c ∧\n        ∀ x ∈ P, ∀ y ∈ P, ∀ z ∈ P,\n          erdosPurdyTwiceArea x y z ≤ erdosPurdyTwiceArea a b c)).card\n\n/-- The exact extremal maximum-area multiplicity for each finite point count. -/\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ,\n    let bound : ℕ := if n < 3 then 0 else if n = 3 then 1 else n\n    (∀ P : Finset ErdosPurdyAreaPlane, P.card = n → erdosPurdyMaximumAreaCount P ≤ bound) ∧\n    (∃ P : Finset ErdosPurdyAreaPlane, P.card = n ∧ erdosPurdyMaximumAreaCount P = bound)\n",
+    "state": "preparing",
+    "target_digest": "6a4f4ed630923c057a4b73077959e5b780a2544723c45343aac9a469bb63628b"
+  },
+  "target_id": "proposition"
+}

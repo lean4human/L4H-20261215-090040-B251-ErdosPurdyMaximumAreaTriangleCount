@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "6a4f4ed630923c057a4b73077959e5b780a2544723c45343aac9a469bb63628b",
-      "source": {
-        "revision": "d98775afca8ed4743b7e18144bb40468920ea9ef",
-        "path": "README.md",
-        "sha256": "6af90c066a0421cb126c63e6bce6f6908e08949c581cc1c94b544d8cf1b8520a",
-        "authors": [
-          "Paul Erdős",
-          "George Purdy"
-        ],
-        "locator": "Section 4, second paragraph on page 251, asking for the number of triangles of maximum positive area.",
-        "prior_credit": "Erdős and Purdy posed the problem and gave weaker bounds. Braß, Rote and Swanepoel proved the sharp linear bound and gave configurations attaining it."
-      },
       "reading": {
         "en": {
           "statement": "Determine the largest possible number of maximum positive-area triangles formed by a planar set of $n$ distinct points. The extremal number is zero for $0 \\le n \\le 2$, one for $n=3$, and $n$ for $n \\ge 4$. In each case, the bound holds for every such point set and is attained by some set.",
@@ -36,7 +23,44 @@
           "title": "埃尔德什–珀迪的最大面积三角形计数问题",
           "value": "目标同时验证统一上界和达到该上界的点集。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "少于三个点时没有三点子集。三个非共线点恰有一个。全共线集面积均为零。",
+        "correspondence": {
+          "conclusion": "精确极值在点数零至二时为零，三时为一，四及以上时等于点数。",
+          "correspondence": "Lean 把三段共用的界写成一个自然数，并把普遍不等式和达到该界的存在式合取。",
+          "definitions": "无序三点子集每份计一次，面积以坐标行列式的绝对值乘二分之一度量。",
+          "hypotheses": "输入为实欧氏平面内有限点集，含恰好指定数量的不同点。",
+          "reviewer": "site-review-RoJj4v772KKf4IX_f4Huh6TUF4kperYfv8aou0qOPy4",
+          "scope": "1971 年原问及 1975 年重述确定问题归属，2001 年定理 1 和第 2 节支撑大规模情形，三点以下和三点另作初等核对。",
+          "source_statement": "1971 年第 251 页第 4 节第二段问最大和最小非零面积的三角形各能出现多少次。本稿登记最大正面积一支。"
+        },
+        "dependencies": "数学依据为两份原始出处和 2001 年定理 1 及第 2 节。固定 Lean 使用 Mathlib 的二维欧氏空间和定基数幂集。",
+        "domains": "EuclideanSpace ℝ (Fin 2) 给出二维实欧氏空间，Finset 给出有限且无重复的点集。",
+        "evidence": {
+          "audit_sha256": "a2a61e949f88ec51e5b4e22e9756ea6ec2e6b06fa50863e1c0e203fffadf83ef",
+          "owner_pull_request": 1,
+          "proposal_sha256": "93c3a4cd03ea7e1998810d931c8906879cbe7a4902854cf6aee50e54e6c569a8"
+        },
+        "nonvacuity": "空集、单点和两点集给出小点数例子，三个非共线点和沿正方形底边增点给出其余例子。",
+        "preparer": "site-publication-d98775afca8ed4743b7e18144bb40468920ea9ef",
+        "reviewer": "site-review-RoJj4v772KKf4IX_f4Huh6TUF4kperYfv8aou0qOPy4",
+        "source_sha256": "6af90c066a0421cb126c63e6bce6f6908e08949c581cc1c94b544d8cf1b8520a",
+        "target_digest": "6a4f4ed630923c057a4b73077959e5b780a2544723c45343aac9a469bb63628b"
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős",
+          "George Purdy"
+        ],
+        "locator": "Section 4, second paragraph on page 251, asking for the number of triangles of maximum positive area.",
+        "path": "README.md",
+        "prior_credit": "Erdős and Purdy posed the problem and gave weaker bounds. Braß, Rote and Swanepoel proved the sharp linear bound and gave configurations attaining it.",
+        "revision": "d98775afca8ed4743b7e18144bb40468920ea9ef",
+        "sha256": "6af90c066a0421cb126c63e6bce6f6908e08949c581cc1c94b544d8cf1b8520a"
+      },
+      "state": "ready",
+      "target_digest": "6a4f4ed630923c057a4b73077959e5b780a2544723c45343aac9a469bb63628b"
     }
   }
 }
