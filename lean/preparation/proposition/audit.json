@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "全共线时所有行列式为零，子集全被排除。少于三点时定基数幂集为空。",
+      "clause": "count",
+      "conclusion": "筛选条件恰好选出面积为正且不小于点集内其他三角形的三点子集。",
+      "definitions": "行列式绝对值为两倍面积，排列保持其值。定基数幂集每个无序子集只枚举一次。",
+      "dependencies": "计数使用有限集合、定基数幂集和绝对行列式。倍乘二保持实数面积的比较和正性。",
+      "hypotheses": "面积严格为正迫使见证三点互异。比较中允许重复坐标，重复点的行列式为零。",
+      "nonvacuity": "三个非共线点组成的集合有唯一三点子集，任意顶点排列都给出正的两倍面积。",
+      "quantifiers": "每个三点子集内须存在一个顶点排列达到正面积，并与点集内所有有序三元组比较。",
+      "scope_and_credit": "正面积要求对应 Erdős 与 Purdy 原问的最大面积一支，并落实全共线集的计数约定。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零至二的精确值为零。三点的精确值为一。四点正方形的四个三点子集面积相等。",
+      "clause": "values",
+      "conclusion": "分段结果依次为零、一和点数本身，与两语题面中的三个情形逐项一致。",
+      "definitions": "先判小于三，再判等于三。自然数的其余输入恰为四及以上。",
+      "dependencies": "小点数用三点子集计数。四点及以上用定理 1 与同边增点构造。",
+      "hypotheses": "点数通过有限集基数取得，不能取负值，零点输入仍是合法实例。",
+      "nonvacuity": "三个非共线点实现中间分支，正方形实现最后一支的最小规模。",
+      "quantifiers": "对每个自然数点数指定一个界，后面的两个量词在同一个点数和同一个界上取值。",
+      "scope_and_credit": "原问规定要确定的极值。Braß、Rote 和 Swanepoel 提供线性精确值的文献依据。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "少于三点时计数为零。三点至多有一个三点子集。全共线时计数为零。",
+      "clause": "upper",
+      "conclusion": "定理 1 第 52 页及第 2 节证明给出非共线集的上界 n。凸位置下的交替性质给出坐标链，半开周期至多有三倍点数个循环三元组，每个三角形占三个。",
+      "definitions": "上界约束的是点集中达到最大正面积的无序三点子集数。",
+      "dependencies": "2001 年定理 1 和第 2 节证明适用于任意非共线平面点集，包括含边上点或内点的点集。",
+      "hypotheses": "对非共线点集应用定理 1。全共线点集由正性筛选直接处理。",
+      "nonvacuity": "任意指定点数都有相应基数的有限实平面点集，因此基数前提在每一规模可满足。",
+      "quantifiers": "任取基数等于指定点数的有限点集，计数都必须满足同一个上界。",
+      "scope_and_credit": "普遍线性上界归于 Braß、Rote 和 Swanepoel。1971 年原刊给出的是较弱的二次上界。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "取空集、任意一个点及任意两个不同点分别达到零，取三个非共线点达到一，四点直接取单位正方形。",
+      "clause": "attainment",
+      "conclusion": "最大两倍面积为一。底边端点配任一顶边点给出两个，顶边端点配任一底边点给出点数减两个，合计恰为点数。",
+      "definitions": "从单位正方形出发，把额外的互异点置于底边内部。跨两条水平边的三角形的两倍面积等于同边两点间距。",
+      "dependencies": "底为水平线段且高为一时，底长就是两倍面积。同一边上的三点面积为零。",
+      "hypotheses": "见证有两个顶边端点和其余底边点。所有点互异，两平行边的间距为一。",
+      "nonvacuity": "线段内部可提供任意有限数量的不同点，因此同一个构造适用于每个四点及以上的规模。",
+      "quantifiers": "对每个自然数点数均可分别选择一个见证点集，要求基数和计数都精确等于指定值。",
+      "scope_and_credit": "同边增点是 2001 年论文第 2 节及图 1 的构造原则。单位正方形是其四点起始例。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "93c3a4cd03ea7e1998810d931c8906879cbe7a4902854cf6aee50e54e6c569a8",
+  "repository": "lean4human/L4H-20261215-090040-B251-ErdosPurdyMaximumAreaTriangleCount",
+  "reviewer_operation": "site-review-RoJj4v772KKf4IX_f4Huh6TUF4kperYfv8aou0qOPy4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "已对照两份原刊和 2001 年论文。固定稿覆盖最大正面积问题的计数对象、所有自然数规模、普遍上界及达到，原刊并列的最小面积问在本题范围之外。",
+  "source_digest": "6af90c066a0421cb126c63e6bce6f6908e08949c581cc1c94b544d8cf1b8520a",
+  "target_id": "proposition"
+}
